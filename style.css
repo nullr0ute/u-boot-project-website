@@ -110,6 +110,18 @@ header div.header_title div {
 	margin: 1px 20px;
 }
 
+/* Logo and title link back to the front page */
+header div.header_title a.header_home {
+	display: flex;
+	align-items: center;
+	color: white;
+	text-decoration: none;
+}
+
+header div.header_title a.header_home:hover {
+	background: none;
+}
+
 /* Header image */
 header div.header_title img {
 	width: 150px;
